@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hey👋 I'm Hrishiraj Biswas
 
 <!--
 **Rishi0581/Rishi0581** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+#### Data Analyst
+
+### Welcome to my GitHub Profile!
+
+- 🔭 Chasing Opportunity to work as a Data Analyst
+- 🌱 I continuously deepen my domain knowledge and apply analytical thinking to uncover valuable insights and craft compelling data-driven narratives.
+💬 Ask me about Data Analytics, Content Marketing, Ad Campaigns, Marketing Analytics, etc
+📫 How to reach me: ![LinkedIn]https://www.linkedin.com/in/hrishiraj-biswas/
